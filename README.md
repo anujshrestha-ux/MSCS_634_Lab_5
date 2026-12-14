@@ -7,7 +7,7 @@
 This lab applies two clustering approaches, Agglomerative Hierarchical Clustering and DBSCAN, to the Wine dataset from scikit-learn (178 wines, 13 chemical features, 3 true classes). The features are standardized with z-scores first. Hierarchical clustering is tested with different numbers of clusters and linkage rules and interpreted through a dendrogram. DBSCAN is tested over a grid of `eps` and `min_samples` values, with noise points highlighted. Results are judged with the Silhouette, Homogeneity and Completeness scores (plus the Adjusted Rand Index), and the two methods are compared.
 
 ## Repository Contents
-- `Lab5_Assignment_Anuj_Shrestha.ipynb` – the full notebook, with all outputs
+- `notebooks_Lab5_Assignment_Anuj_Shrestha.ipynb` – the full notebook, with all outputs
 - `hierarchical_vs_dbscan.png` – true classes, Ward clusters and DBSCAN clusters side by side (PCA view)
 - `dendrogram.png` – Ward dendrogram with the 3-cluster cut
 - `README.md` – this summary
